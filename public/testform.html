@@ -10,22 +10,35 @@
       crossorigin="anonymous"
     >
 </head>
-<body>
-    <form action="/submit" method="POST" class="container-md mt-5">
-      <legend>Enter your name and date of birth</legend>
-      <div class="mb-3">
-        <label for="username" class="form-label">Name:</label>
-        <input type="text" name="username" class="form-control" placeholder="Enter your name" required>
+<body class="bg-light">
+  <div class="container mt-5">
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <!-- Card Wrapper -->
+        <div class="card shadow-sm border-0 rounded-4">
+          <div class="card-body p-4">
+            <h3 class="text-center mb-4 text-primary">Contact Form</h3>
+              <form action="/submit" method="POST" class="container-md mt-5">
+                <legend>Enter your name and date of birth</legend>
+                <div class="mb-3">
+                  <label for="username" class="form-label">Name:</label>
+                  <input type="text" name="username" class="form-control" placeholder="Enter your name" required>
+                </div>
+                <div class="mb-3">
+                  <label for="dateofbirth" class="form-label">Date of Birth:</label>
+                  <input type="date" name="dateofbirth" class="form-control" title="Date of birth (YYYY-MM-DD)" placeholder="YYYY-MM-DD" required>
+                </div>
+                <button type="submit" class="btn btn-primary">Send</button>
+              </form>
+            </form>
+          </div>
+        </div>
       </div>
-      <div class="mb-3">
-        <label for="dateofbirth" class="form-label">Date of Birth:</label>
-        <input type="date" name="dateofbirth" class="form-control" title="Date of birth (YYYY-MM-DD)" placeholder="YYYY-MM-DD" required>
-      </div>
-      <button type="submit" class="btn btn-primary">Send</button>
-    </form>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-      crossorigin="anonymous">
-    </script>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous">
+  </script>
 </body>
 </html>
